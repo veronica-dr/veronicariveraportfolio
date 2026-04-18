@@ -1,0 +1,574 @@
+.memory-manor,
+.memory-manor * {
+  box-sizing: border-box;
+}
+.memory-manor {
+  background: #feece4;
+  height: 7288px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-5 {
+  background: #701f19;
+  width: 1464px;
+  height: 378px;
+  position: absolute;
+  left: -12px;
+  top: 0px;
+}
+.conceptual-project {
+  color: #701f19;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 31px;
+  top: 423px;
+  width: 385px;
+}
+.october-2025 {
+  color: #701f19;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 31px;
+  top: 445px;
+  width: 385px;
+}
+.a-greeting-card-with-a-scrapbooking-twist-paste-notes-polaroid-images-ticket-stubs-and-more-along-the-inside-of-this-house-themed-card-to-personalize-your-memory-manor {
+  color: #701f19;
+  text-align: center;
+  font-family: "Jost-Italic", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  font-style: italic;
+  position: absolute;
+  left: 122px;
+  top: 608px;
+  width: 621px;
+  height: 44px;
+}
+.image-1 {
+  width: 565.72px;
+  height: 109px;
+  position: absolute;
+  left: 439px;
+  top: 101px;
+  object-fit: cover;
+  aspect-ratio: 565.72/109;
+}
+.i-m-a-visual-designer-focused-on-creating-human-centered-emotionally-grounded-products-my-practice-is-built-on-empathy-and-supporting-users-so-that-they-can-live-happy-and-fulfilled-lives {
+  color: #feece4;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 439px;
+  top: 230px;
+  width: 582px;
+}
+.vector-2 {
+  width: 1605.4px;
+  height: 457.65px;
+  position: absolute;
+  left: -97.09px;
+  top: -98.17px;
+  overflow: visible;
+}
+.vector-1 {
+  width: 1.83px;
+  height: 1.83px;
+  position: absolute;
+  left: 503.06px;
+  top: 1073.75px;
+  overflow: visible;
+}
+.image-2 {
+  width: 620px;
+  height: 122px;
+  position: absolute;
+  left: 133px;
+  top: 486px;
+  object-fit: cover;
+  aspect-ratio: 620/122;
+}
+.product-design {
+  background: #a32d24;
+  border-radius: 0px;
+  width: 192px;
+  height: 38px;
+  position: absolute;
+  left: 108px;
+  top: 686px;
+}
+.design-research {
+  background: #a32d24;
+  border-radius: 0px;
+  width: 142px;
+  height: 38px;
+  position: absolute;
+  left: 317px;
+  top: 686px;
+}
+.print-design {
+  background: #a32d24;
+  border-radius: 0px;
+  width: 141px;
+  height: 38px;
+  position: absolute;
+  left: 476px;
+  top: 686px;
+}
+.craft {
+  background: #a32d24;
+  border-radius: 0px;
+  width: 142px;
+  height: 38px;
+  position: absolute;
+  left: 635px;
+  top: 686px;
+}
+.standingupopendoor-1 {
+  width: 626px;
+  height: 573px;
+  position: absolute;
+  left: 826px;
+  top: 437px;
+  object-fit: cover;
+  aspect-ratio: 626/573;
+}
+.h-3-regular {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - -57px);
+  top: 1025px;
+  width: 563px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.h-3-regular-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.h-3-regular-span2 {
+  color: #1e1e1e;
+  font-family: "Jost-Regular", sans-serif;
+}
+.basicfrontalview-1 {
+  width: 803px;
+  height: 805px;
+  position: absolute;
+  left: 24px;
+  top: 749px;
+  object-fit: cover;
+  aspect-ratio: 803/805;
+}
+.h-3-regular2 {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 0px);
+  top: 2055px;
+  width: 630px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.h-3-regular-2-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.h-3-regular-2-span2 {
+  color: #1e1e1e;
+  font-family: "Jost-Regular", sans-serif;
+}
+.h-3-regular3 {
+  color: #701f19;
+  text-align: left;
+  font-family: "Jost-BoldItalic", sans-serif;
+  font-size: 30px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  font-style: italic;
+  position: absolute;
+  left: calc(50% - 0px);
+  top: 2217px;
+  width: 630px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.openinside-1 {
+  width: 1340px;
+  height: 1053px;
+  position: absolute;
+  left: 100px;
+  top: 1216px;
+  object-fit: cover;
+  aspect-ratio: 1340/1053;
+}
+.research-research-surrounded-observing-existing-designs-that-evoked-delight-nostalgia-and-coziness-many-of-these-were-small-structural-figurines-unfolding-boxes-unconventional-bags-and-more-we-referenced-omar-sosa-tzec-s-design-delight-framework-which-cites-six-factors-in-delightful-designs-engagement-surprise-liveliness-cuteness-serendipity-and-reassurance {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 720px;
+  top: 2362px;
+  width: 592px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.research-research-surrounded-observing-existing-designs-that-evoked-delight-nostalgia-and-coziness-many-of-these-were-small-structural-figurines-unfolding-boxes-unconventional-bags-and-more-we-referenced-omar-sosa-tzec-s-design-delight-framework-which-cites-six-factors-in-delightful-designs-engagement-surprise-liveliness-cuteness-serendipity-and-reassurance-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.research-research-surrounded-observing-existing-designs-that-evoked-delight-nostalgia-and-coziness-many-of-these-were-small-structural-figurines-unfolding-boxes-unconventional-bags-and-more-we-referenced-omar-sosa-tzec-s-design-delight-framework-which-cites-six-factors-in-delightful-designs-engagement-surprise-liveliness-cuteness-serendipity-and-reassurance-span2 {
+  color: #000000;
+  font-family: "Jost-Regular", sans-serif;
+}
+.results-from-this-research-it-was-clear-that-delightful-designs-hinged-on-surprise-and-engagement-as-the-primary-qualities-which-engendered-delight-in-users-essentially-the-goal-was-to-take-something-simple-such-as-a-bag-and-throw-in-a-twist {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 720px;
+  top: 2709px;
+  width: 592px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.results-from-this-research-it-was-clear-that-delightful-designs-hinged-on-surprise-and-engagement-as-the-primary-qualities-which-engendered-delight-in-users-essentially-the-goal-was-to-take-something-simple-such-as-a-bag-and-throw-in-a-twist-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.results-from-this-research-it-was-clear-that-delightful-designs-hinged-on-surprise-and-engagement-as-the-primary-qualities-which-engendered-delight-in-users-essentially-the-goal-was-to-take-something-simple-such-as-a-bag-and-throw-in-a-twist-span2 {
+  color: #000000;
+  font-family: "Jost-Regular", sans-serif;
+}
+.outcome-the-memory-manor-greeting-card-series-is-a-series-of-greeting-cards-for-various-occasions-much-like-other-cards-but-with-a-unique-house-themed-envelope-and-an-unconventional-card-inside-the-card-captivates-the-user-s-intrigue-with-its-structural-envelope-the-memory-manor-s-card-like-typical-greeting-cards-provides-a-pre-written-message-as-well-as-space-to-write-messages-or-place-signatures-for-loved-ones-when-you-unfold-the-memory-manor-card-it-reveals-twelve-differently-sized-sections-to-place-memories-in-the-form-of-notes-ticket-stubs-polaroid-pictures-and-more {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 722px;
+  top: 4805px;
+  width: 592px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.outcome-the-memory-manor-greeting-card-series-is-a-series-of-greeting-cards-for-various-occasions-much-like-other-cards-but-with-a-unique-house-themed-envelope-and-an-unconventional-card-inside-the-card-captivates-the-user-s-intrigue-with-its-structural-envelope-the-memory-manor-s-card-like-typical-greeting-cards-provides-a-pre-written-message-as-well-as-space-to-write-messages-or-place-signatures-for-loved-ones-when-you-unfold-the-memory-manor-card-it-reveals-twelve-differently-sized-sections-to-place-memories-in-the-form-of-notes-ticket-stubs-polaroid-pictures-and-more-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.outcome-the-memory-manor-greeting-card-series-is-a-series-of-greeting-cards-for-various-occasions-much-like-other-cards-but-with-a-unique-house-themed-envelope-and-an-unconventional-card-inside-the-card-captivates-the-user-s-intrigue-with-its-structural-envelope-the-memory-manor-s-card-like-typical-greeting-cards-provides-a-pre-written-message-as-well-as-space-to-write-messages-or-place-signatures-for-loved-ones-when-you-unfold-the-memory-manor-card-it-reveals-twelve-differently-sized-sections-to-place-memories-in-the-form-of-notes-ticket-stubs-polaroid-pictures-and-more-span2 {
+  color: #000000;
+  font-family: "Jost-Regular", sans-serif;
+}
+.outcome-with-its-multiple-surprising-features-long-term-use-and-engagement-and-sentimental-meaning-the-design-functions-as-a-perfect-low-pressure-gift-for-loved-ones-particularly-those-who-enjoy-photography-or-scrapbooking-warm-soft-colors-emphasize-the-sentimental-nature-of-this-gift-while-keeping-it-approachable-and-dollhouse-like {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 787px;
+  top: 5968px;
+  width: 592px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.outcome-with-its-multiple-surprising-features-long-term-use-and-engagement-and-sentimental-meaning-the-design-functions-as-a-perfect-low-pressure-gift-for-loved-ones-particularly-those-who-enjoy-photography-or-scrapbooking-warm-soft-colors-emphasize-the-sentimental-nature-of-this-gift-while-keeping-it-approachable-and-dollhouse-like-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.outcome-with-its-multiple-surprising-features-long-term-use-and-engagement-and-sentimental-meaning-the-design-functions-as-a-perfect-low-pressure-gift-for-loved-ones-particularly-those-who-enjoy-photography-or-scrapbooking-warm-soft-colors-emphasize-the-sentimental-nature-of-this-gift-while-keeping-it-approachable-and-dollhouse-like-span2 {
+  color: #000000;
+  font-family: "Jost-Regular", sans-serif;
+}
+.creating-the-memory-manor-was-a-great-experience-in-creating-something-physical-from-scratch-and-testing-out-my-design-thinking-the-design-delight-framework-was-also-a-fun-and-fascinating-perspective-to-take-on-design-this-way-of-thinking-sticks-with-me-now-through-all-my-projects {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 790px;
+  top: 6636px;
+  width: 592px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.creating-the-memory-manor-was-a-great-experience-in-creating-something-physical-from-scratch-and-testing-out-my-design-thinking-the-design-delight-framework-was-also-a-fun-and-fascinating-perspective-to-take-on-design-this-way-of-thinking-sticks-with-me-now-through-all-my-projects-span {
+  color: #000000;
+  font-family: "Jost-Regular", sans-serif;
+}
+.creating-the-memory-manor-was-a-great-experience-in-creating-something-physical-from-scratch-and-testing-out-my-design-thinking-the-design-delight-framework-was-also-a-fun-and-fascinating-perspective-to-take-on-design-this-way-of-thinking-sticks-with-me-now-through-all-my-projects-span2 {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.solution-after-exploring-different-structural-cards-wallets-notebooks-and-boxes-the-house-styled-card-was-decided-on {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 720px;
+  top: 2885px;
+  width: 592px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.solution-after-exploring-different-structural-cards-wallets-notebooks-and-boxes-the-house-styled-card-was-decided-on-span {
+  color: #701f19;
+  font-family: "Jost-Bold", sans-serif;
+  font-weight: 700;
+}
+.solution-after-exploring-different-structural-cards-wallets-notebooks-and-boxes-the-house-styled-card-was-decided-on-span2 {
+  color: #000000;
+  font-family: "Jost-Regular", sans-serif;
+}
+.evalperson-1 {
+  width: 683px;
+  height: 742px;
+  position: absolute;
+  left: 0px;
+  top: 1831px;
+  object-fit: cover;
+  aspect-ratio: 683/742;
+}
+.firstsketches-1 {
+  width: 637px;
+  height: 413px;
+  position: absolute;
+  left: 46px;
+  top: 2631px;
+  object-fit: cover;
+  aspect-ratio: 637/413;
+}
+.secondsketches-1 {
+  width: 704px;
+  height: 446px;
+  position: absolute;
+  left: 679px;
+  top: 2989px;
+  object-fit: cover;
+  aspect-ratio: 704/446;
+}
+.photo-1-1 {
+  width: 593px;
+  height: 791px;
+  position: absolute;
+  left: 0px;
+  top: 4138px;
+  object-fit: cover;
+  aspect-ratio: 593/791;
+}
+.photo-2-1 {
+  width: 1443px;
+  height: 1924px;
+  position: absolute;
+  left: 0px;
+  top: 2889px;
+  object-fit: cover;
+  aspect-ratio: 1443/1924;
+}
+.two-1 {
+  width: 1511px;
+  height: 1079px;
+  position: absolute;
+  left: -16px;
+  top: 4866px;
+  object-fit: cover;
+  aspect-ratio: 1511/1079;
+}
+.reassurance-1-1 {
+  width: 854px;
+  height: 744px;
+  position: absolute;
+  left: 6px;
+  top: 5728px;
+  object-fit: cover;
+  aspect-ratio: 854/744;
+}
+.takeaways-1 {
+  width: 614px;
+  height: 616px;
+  position: absolute;
+  left: 80px;
+  top: 6490px;
+  object-fit: cover;
+  aspect-ratio: 614/616;
+}
+.navbar {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-2 {
+  background: #a32d24;
+  border-style: solid;
+  border-color: #feece4;
+  border-width: 2px;
+  width: 239px;
+  height: 47px;
+  position: absolute;
+  left: 364px;
+  top: 354px;
+}
+.rectangle-3 {
+  background: #a32d24;
+  border-style: solid;
+  border-color: #feece4;
+  border-width: 2px;
+  width: 239px;
+  height: 47px;
+  position: absolute;
+  left: 600px;
+  top: 354px;
+}
+.rectangle-4 {
+  background: #a32d24;
+  border-style: solid;
+  border-color: #feece4;
+  border-width: 2px;
+  width: 239px;
+  height: 47px;
+  position: absolute;
+  left: 836px;
+  top: 354px;
+}
+.rectangle-6 {
+  background: #a32d24;
+  border-style: solid;
+  border-color: #feece4;
+  border-width: 2px;
+  width: 384px;
+  height: 47px;
+  position: absolute;
+  left: 1068px;
+  top: 354px;
+}
+.contact {
+  color: #feece4;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 930px;
+  top: 366px;
+}
+.rectangle-7 {
+  background: #a32d24;
+  border-style: solid;
+  border-color: #feece4;
+  border-width: 2px;
+  width: 411px;
+  height: 47px;
+  position: absolute;
+  left: -40px;
+  top: 354px;
+}
+.case-studies {
+  color: #feece4;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 441px;
+  top: 366px;
+}
+.about-me {
+  color: #feece4;
+  text-align: left;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 686px;
+  top: 366px;
+}
+.vector-3 {
+  width: 296.8px;
+  height: 149.6px;
+  position: absolute;
+  left: 939px;
+  top: 6959px;
+  overflow: visible;
+}
+.vector-4 {
+  width: 84px;
+  height: 84px;
+  position: absolute;
+  left: 1194.2px;
+  top: 7055.8px;
+  overflow: visible;
+}
+.rectangle-8 {
+  background: #a32d24;
+  border-radius: 5px;
+  width: 207px;
+  height: 42px;
+  position: absolute;
+  left: 1174px;
+  top: 7178px;
+}
+.check-out-my-next-project {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Jost-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+  position: absolute;
+  left: 1188px;
+  top: 7187px;
+}
